@@ -1,0 +1,143 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+
+<body>
+
+    <!-- PAGE CONTAINER -->
+    <div class="page-container">
+
+        <!-- CALCULATOR -->
+        <div class="calculator">
+
+            <!-- SCREEN -->
+            <input 
+                type="text" 
+                class="calculator-screen" 
+                value="" 
+                disabled 
+                placeholder="0"
+            />
+
+            <!-- KEYS -->
+            <div class="calculator-keys">
+
+                <button type="button" value="7">7</button>
+                <button type="button" value="8">8</button>
+                <button type="button" value="9">9</button>
+                <button type="button" class="operator" value="+">+</button>
+
+                <button type="button" value="4">4</button>
+                <button type="button" value="5">5</button>
+                <button type="button" value="6">6</button>
+                <button type="button" class="operator" value="-">-</button>
+
+                <button type="button" value="1">1</button>
+                <button type="button" value="2">2</button>
+                <button type="button" value="3">3</button>
+                <button type="button" class="operator" value="*">
+                    &times;
+                </button>
+
+                <button type="button" value="0">0</button>
+
+                <button type="button" class="decimal" value=".">
+                    .
+                </button>
+
+                <button 
+                    type="button" 
+                    class="all-clear" 
+                    value="all-clear"
+                >
+                    AC
+                </button>
+
+                <button type="button" class="operator" value="/">
+                    &divide;
+                </button>
+
+                <button 
+                    type="button" 
+                    class="equal-sign operator" 
+                    value="="
+                >
+                    =
+                </button>
+
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <footer>
+
+            <div class="footer-container">
+
+                <!-- BRAND SECTION -->
+                <div class="footer-brand">
+
+                    <h2>Brandon Mbori</h2>
+
+                    <p>
+                        Turning ideas into powerful digital experiences.
+                        Building modern websites, AI solutions, and creative systems
+                        that help businesses grow faster online.
+                    </p>
+
+                </div>
+
+                <!-- CONTACT SECTION -->
+                <div class="footer-contact">
+
+                    <h3>Contact Me</h3>
+
+                    <!-- EMAIL -->
+                    <div class="contact-item">
+
+                        <i class="fas fa-envelope"></i>
+
+                        <a href="mailto:mboribrandon@gmail.com">
+                            mboribrandon@gmail.com
+                        </a>
+
+                    </div>
+
+                    <!-- WHATSAPP -->
+                    <div class="contact-item">
+
+                        <i class="fab fa-whatsapp"></i>
+
+                        <a href="https://wa.me/241065973019" target="_blank">
+                            +241 065973019
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- FOOTER BOTTOM -->
+            <div class="footer-bottom">
+                © 2026 Brandon Mbori | Designed with passion and innovation.
+            </div>
+
+        </footer>
+
+    </div>
+
+    <!-- SCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
